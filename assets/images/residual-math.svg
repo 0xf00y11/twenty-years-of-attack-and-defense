@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="480" viewBox="0 0 1240 480" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="1240" height="480" fill="#ffffff"/>
+<defs><marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker><marker id="arwR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arwT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0d9488"/></marker></defs>
+<text x="40" y="46" font-size="26" font-weight="700" fill="#0f172a">三张公式卡：没发现，不等于没有</text>
+<text x="40" y="74" font-size="14" fill="#64748b">渗透测试只能证明「我找到了这些」，不能证明「没有别的」</text>
+<rect x="44" y="104" width="372" height="310" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="78" cy="144" r="16" fill="#2563eb"/>
+<text x="78" y="149" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="104" y="150" font-size="17" fill="#2563eb" text-anchor="start" font-weight="700">三倍法则</text>
+<text x="68" y="196" font-size="12.6" fill="#334155" text-anchor="start" font-weight="400">检查 n 个独立点、零发现</text>
+<text x="68" y="228" font-size="12.6" fill="#2563eb" text-anchor="start" font-weight="700">95% 置信上界 ≈ 3 / n</text>
+<text x="68" y="260" font-size="12.6" fill="#2563eb" text-anchor="start" font-weight="400">n = 30 → 10%</text>
+<text x="68" y="292" font-size="12.6" fill="#334155" text-anchor="start" font-weight="400">n = 300 → 1%</text>
+<text x="68" y="324" font-size="12.6" fill="#334155" text-anchor="start" font-weight="400">前提：样本独立、近随机抽样，</text>
+<text x="68" y="356" font-size="12.6" fill="#334155" text-anchor="start" font-weight="400">不是「随便点了几页」</text>
+<rect x="440" y="104" width="372" height="310" rx="14" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+<circle cx="474" cy="144" r="16" fill="#7c3aed"/>
+<text x="474" y="149" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="500" y="150" font-size="17" fill="#7c3aed" text-anchor="start" font-weight="700">捕获-再捕获</text>
+<text x="464" y="196" font-size="12.6" fill="#334155" text-anchor="start" font-weight="400">两次独立测试：n₁、n₂、重叠 m</text>
+<text x="464" y="228" font-size="12.6" fill="#7c3aed" text-anchor="start" font-weight="700">N ≈ (n₁+1)(n₂+1)/(m+1) − 1</text>
+<text x="464" y="260" font-size="12.6" fill="#7c3aed" text-anchor="start" font-weight="400">例：20、18、8 → ≈ 43</text>
+<text x="464" y="292" font-size="12.6" fill="#334155" text-anchor="start" font-weight="400">两轮看到 30 个，预计漏 13 个</text>
+<text x="464" y="324" font-size="12.6" fill="#334155" text-anchor="start" font-weight="400">前提：两轮互不看答案、</text>
+<text x="464" y="356" font-size="12.6" fill="#334155" text-anchor="start" font-weight="400">抓到每个漏洞的概率大致相近</text>
+<rect x="836" y="104" width="372" height="310" rx="14" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.8"/>
+<circle cx="870" cy="144" r="16" fill="#0d9488"/>
+<text x="870" y="149" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="896" y="150" font-size="17" fill="#0d9488" text-anchor="start" font-weight="700">PPV 与基础率</text>
+<text x="860" y="196" font-size="12.6" fill="#334155" text-anchor="start" font-weight="400">PPV = TP / (TP + FP)</text>
+<text x="860" y="228" font-size="12.6" fill="#0d9488" text-anchor="start" font-weight="700">1000 条告警、真 2%、召回 90%、</text>
+<text x="860" y="260" font-size="12.6" fill="#0d9488" text-anchor="start" font-weight="400">误报 10% → TP 18、FP 98</text>
+<text x="860" y="292" font-size="12.6" fill="#334155" text-anchor="start" font-weight="400">PPV = 18 / 116 ≈ 15.5%</text>
+<text x="860" y="324" font-size="12.6" fill="#334155" text-anchor="start" font-weight="400">基础率越低，越要人工验证——</text>
+<text x="860" y="356" font-size="12.6" fill="#334155" text-anchor="start" font-weight="400">这不是流程繁琐，是唯一的解法</text>
+<text x="620" y="448" font-size="12.5" fill="#64748b" text-anchor="middle" font-weight="400">三个边界都写在卡片里：公式只给量级，不给绝对结论；报告里每句结论都带边界。</text>
+</svg>
