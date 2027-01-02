@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="486" viewBox="0 0 1240 486" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="1240" height="486" fill="#ffffff"/>
+<text x="40" y="44" font-size="26" font-weight="700" fill="#0f172a">五种找法：问的都是同一件事</text>
+<text x="40" y="72" font-size="14" fill="#64748b">哪一行代码能出问题，它在哪；每一种方法给的是不同形状的答案</text>
+<rect x="40" y="118" width="222" height="256" rx="12" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+<text x="60" y="152" font-size="18" font-weight="700" fill="#0d9488">黑盒</text>
+<text x="60" y="196" font-size="11.5" fill="#94a3b8">给什么</text>
+<text x="60" y="216" font-size="13.5" fill="#0f172a">能连的地址</text>
+<text x="60" y="258" font-size="11.5" fill="#94a3b8">靠什么</text>
+<text x="60" y="278" font-size="13.5" fill="#0f172a">外表与反馈</text>
+<text x="60" y="320" font-size="11.5" fill="#94a3b8">产出</text>
+<text x="60" y="340" font-size="13.5" fill="#0f172a">可复现的请求</text>
+<text x="60" y="364" font-size="11.5" fill="#64748b">※ 看不见里面，只能试</text>
+<rect x="278" y="118" width="222" height="256" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="298" y="152" font-size="18" font-weight="700" fill="#2563eb">代码审计</text>
+<text x="298" y="196" font-size="11.5" fill="#94a3b8">给什么</text>
+<text x="298" y="216" font-size="13.5" fill="#0f172a">源代码</text>
+<text x="298" y="258" font-size="11.5" fill="#94a3b8">靠什么</text>
+<text x="298" y="278" font-size="13.5" fill="#0f172a">数据流 · 危险函数</text>
+<text x="298" y="320" font-size="11.5" fill="#94a3b8">产出</text>
+<text x="298" y="340" font-size="13.5" fill="#0f172a">污点到达的路径</text>
+<text x="298" y="364" font-size="11.5" fill="#64748b">※ 可达性要人判</text>
+<rect x="516" y="118" width="222" height="256" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="536" y="152" font-size="18" font-weight="700" fill="#7c3aed">模糊测试</text>
+<text x="536" y="196" font-size="11.5" fill="#94a3b8">给什么</text>
+<text x="536" y="216" font-size="13.5" fill="#0f172a">能跑的程序</text>
+<text x="536" y="258" font-size="11.5" fill="#94a3b8">靠什么</text>
+<text x="536" y="278" font-size="13.5" fill="#0f172a">覆盖率 × 变异</text>
+<text x="536" y="320" font-size="11.5" fill="#94a3b8">产出</text>
+<text x="536" y="340" font-size="13.5" fill="#0f172a">崩溃样本</text>
+<text x="536" y="364" font-size="11.5" fill="#64748b">※ 覆盖不等于安全</text>
+<rect x="754" y="118" width="222" height="256" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+<text x="774" y="152" font-size="18" font-weight="700" fill="#b45309">补丁对比</text>
+<text x="774" y="196" font-size="11.5" fill="#94a3b8">给什么</text>
+<text x="774" y="216" font-size="13.5" fill="#0f172a">前后两个版本</text>
+<text x="774" y="258" font-size="11.5" fill="#94a3b8">靠什么</text>
+<text x="774" y="278" font-size="13.5" fill="#0f172a">结构差异</text>
+<text x="774" y="320" font-size="11.5" fill="#94a3b8">产出</text>
+<text x="774" y="340" font-size="13.5" fill="#0f172a">被改掉的那一行</text>
+<text x="774" y="364" font-size="11.5" fill="#64748b">※ 重构会淹掉它</text>
+<rect x="992" y="118" width="222" height="256" rx="12" fill="#fdf2f8" stroke="#be185d" stroke-width="1.5"/>
+<text x="1012" y="152" font-size="18" font-weight="700" fill="#be185d">模型辅助</text>
+<text x="1012" y="196" font-size="11.5" fill="#94a3b8">给什么</text>
+<text x="1012" y="216" font-size="13.5" fill="#0f172a">源码 + 上下文</text>
+<text x="1012" y="258" font-size="11.5" fill="#94a3b8">靠什么</text>
+<text x="1012" y="278" font-size="13.5" fill="#0f172a">模式识别</text>
+<text x="1012" y="320" font-size="11.5" fill="#94a3b8">产出</text>
+<text x="1012" y="340" font-size="13.5" fill="#0f172a">候选清单（待验证）</text>
+<text x="1012" y="364" font-size="11.5" fill="#64748b">※ 会编，会漏</text>
+<text x="40" y="390" font-size="13" font-weight="700" fill="#0f172a">它们不是赛跑，是接棒</text>
+<rect x="40" y="404" width="222" height="40" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="151" y="429" font-size="12.5" fill="#334155" text-anchor="middle">黑盒：看到可疑点</text>
+<text x="272" y="430" font-size="16" fill="#94a3b8" text-anchor="middle">→</text>
+<rect x="278" y="404" width="222" height="40" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="389" y="429" font-size="12.5" fill="#334155" text-anchor="middle">审计：找到那一行</text>
+<text x="510" y="430" font-size="16" fill="#94a3b8" text-anchor="middle">→</text>
+<rect x="516" y="404" width="222" height="40" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="627" y="429" font-size="12.5" fill="#334155" text-anchor="middle">Fuzz：复现出来</text>
+<text x="748" y="430" font-size="16" fill="#94a3b8" text-anchor="middle">→</text>
+<rect x="754" y="404" width="222" height="40" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="865" y="429" font-size="12.5" fill="#334155" text-anchor="middle">补丁对比：厂商改在哪</text>
+<text x="986" y="430" font-size="16" fill="#94a3b8" text-anchor="middle">→</text>
+<rect x="992" y="404" width="222" height="40" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="1103" y="429" font-size="12.5" fill="#334155" text-anchor="middle">模型：整理成稿</text>
+</svg>
