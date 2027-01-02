@@ -9,6 +9,8 @@ title: "Twenty Years of Attack and Defense — English overview"
 
 This is the English overview of a book being written in Chinese, in public, in drafts. The chapters themselves are in Chinese; links below go to them.
 
+简体中文：[完整目录与正文](../README.md)
+
 ## What the book is
 
 I got into security in 2007 and started working in 2010. My first job was a network administrator at an IDC on the edge of the city — two bus rides away. Night shifts were the worst: the phone would ring because a customer's site had been injected, or the machine was running a PHP DDoS script and the uplink was saturated. No port mirroring, no traffic graphs; you stood in front of the rack and pulled cables one by one to see which one made the traffic drop. By the time you finished, it was morning.

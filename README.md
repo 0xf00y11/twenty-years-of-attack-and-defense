@@ -5,7 +5,7 @@ title: "攻防二十年"
 
 # 攻防二十年
 
-English overview: [en/README.md](en/README.md)
+简体中文 ｜ [English overview](en/README.md)
 
 副标题：2007 到今天，渗透、防守与竞技
 
